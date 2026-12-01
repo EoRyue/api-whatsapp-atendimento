@@ -1,0 +1,33 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3051,
+            "askForPassword": true,
+            "driver": "PostgreSQL",
+            "name": "wbatendimento",
+            "database": "wbatendimento",
+            "username": "postgres"
+        },
+        {
+            "port": 3050,
+            "firebirdOptions": {
+                "lowercase_keys": false,
+                "role": null,
+                "pageSize": 4096,
+                "retryConnectionInterval": 1000,
+                "blobAsText": false,
+                "encoding": "UTF8"
+            },
+            "previewLimit": 50,
+            "driver": "SQLTools Firebird",
+            "name": "ELITEC",
+            "database": "C:\\Users\\camil\\whatsapp-atendimento\\database\\migrations\\ELITEC3.FDB",
+            "host": "localhost",
+            "username": "SYSDBA",
+            "connectionMethod": "Server and Port"
+        }
+    ]
+}
