@@ -38,7 +38,8 @@ const MAPA = {
     cnpj: "CNPJ",                          // CNPJ
     chave: null,                           // Chave (dias) -> também define o status. TODO
     max_licencas: "NUM_LICENCA",           // Quantidade de licenças (confirmar)
-    quantidade_notas: null,                // Limite de NFes. TODO
+    quantidade_notas: null,
+    pacotes_contratados: null,                // Limite de NFes. TODO
     detalhamento_pacotes: null,            // Pacotes contratados. TODO
 };
 
@@ -50,6 +51,7 @@ const CONVERSAO = {
     chave: (v) => (texto(v) === null ? null : inteiro(v)),
     max_licencas: inteiro,
     quantidade_notas: inteiro,
+    pacotes_contratados: texto,
     detalhamento_pacotes: texto,
 };
 
